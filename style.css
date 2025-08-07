@@ -1,0 +1,68 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1bfef;
+  padding: 30px;
+  background-image: url(shw.jpg);
+}
+
+center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+
+input, select {
+  width: 300px;
+  padding: 10px;
+  margin: 5px 0 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+
+label {
+  font-weight: bold;
+  color: #444;
+  align-self: flex-start;
+  margin-left: calc(50% - 150px); /* Alinha com os inputs */
+}
+
+
+button {
+  padding: 10px 25px;
+  background-color: #a53f72;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #b30045;
+}
+
+div {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #eb779a;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
